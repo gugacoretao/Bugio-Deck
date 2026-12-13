@@ -2,7 +2,7 @@
 
 Launcher para Windows que reúne várias contas do [PokeIdle](https://pokeidle.io/app) em uma janela. Cada conta tem sua própria sessão, então você pode acompanhar as hunts das alts, jogar na principal e abrir lives da Twitch ou da Kick pelo mesmo painel.
 
-**[Baixar a versão mais recente para Windows x64](https://github.com/gugacoretao/bugio-deck-atualizacoes/releases/latest)** · [Ver todas as versões](https://github.com/gugacoretao/bugio-deck-atualizacoes/releases)
+**[Baixar a versão mais recente para Windows x64](https://github.com/gugacoretao/Bugio-Deck/releases/latest)** · [Ver todas as versões](https://github.com/gugacoretao/Bugio-Deck/releases)
 
 ## Primeiros passos
 
